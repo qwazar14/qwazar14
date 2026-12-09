@@ -1,23 +1,25 @@
-### Maksym Mezhyrytskyi
+<img src="header.svg" width="100%" alt="Maksym Mezhyrytskyi. I build online shops and the systems behind them, and keep them running.">
 
-Freelance web developer for small businesses. I build and look after online shops and the systems behind them, from the storefront to the server it runs on.
+I am the only developer behind these three businesses. Design, code, server, search traffic: one person to call.
 
-**What I do**
+**[tihon.com.ua](https://tihon.com.ua/en/)** is the shop of a manufacturer working since 2015. I wrote its WooCommerce theme from scratch in three languages, moved it from shared hosting to a VPS, and built what stands behind it: stock that syncs with the warehouse every 30 minutes, a dealer portal with its own price feed, and a Django ERP that took over 8,000 orders from the CRM the staff had used for years.
 
-- WordPress and WooCommerce shops: custom themes and plugins, speed, checkout fixes
-- Order and stock syncing between a shop, a CRM and a warehouse
-- Small custom ERP/CRM systems in Python/Django, when off-the-shelf tools no longer fit
-- Moving sites from old shared hosting to a VPS: nginx, PHP-FPM, MySQL/PostgreSQL, backups, monitoring
-- Technical SEO, Google Search Console, Google Business Profile and Merchant Center
+**[hubert.com.ua](https://www.hubert.com.ua/)** is a hunting store with a workshop. Custom theme, 887 supplier products merged into 307 clean cards with variants, stock exchanged with the store's accounting software every 15 minutes, Google Merchant Center and Business Profile set up and looked after.
 
-**Stack:** PHP, Python (Django), JavaScript/TypeScript (Next.js, Node), MySQL, PostgreSQL, Redis, Linux, nginx.
+**mariasonet.com** is in build for a footwear manufacturer: a retail shop, a closed wholesale portal and a warehouse module on one product base. Next.js, TypeScript, Prisma.
 
-**Some public work**
+### If you run a small business
 
-- [custom-phone-field](https://github.com/qwazar14/custom-phone-field), [secure-patch](https://github.com/qwazar14/secure-patch), [pinned-menu](https://github.com/qwazar14/pinned-menu): small WordPress plugins
-- [riverfishing](https://github.com/qwazar14/riverfishing): a fishing simulator mod for Minecraft
-- [pixel-forge](https://github.com/qwazar14/pixel-forge): an isometric pixel-art editor on Godot (C#)
+I take on freelance work of the same kind:
 
-Most of my client work lives in private repositories.
+- an online shop on WordPress/WooCommerce, or a custom one when WooCommerce is not enough
+- a slow or broken site fixed, moved to a proper server, backed up
+- your shop, CRM and warehouse made to agree with each other
+- checkout, search and product pages that stop losing orders
+- Google: Search Console, Business Profile, Merchant Center
 
-**Contact:** [LinkedIn](https://www.linkedin.com/in/maksym-mezhyrytskyi-28744b219/). Open to freelance projects, remote, in English, Ukrainian or Russian.
+I write in English, Ukrainian and Russian, and work remotely. [Write to me on LinkedIn](https://www.linkedin.com/in/maksym-mezhyrytskyi-28744b219/).
+
+### Open code
+
+Client code is private. What is public here: small WordPress plugins ([custom-phone-field](https://github.com/qwazar14/custom-phone-field), [custom-mobile-filter](https://github.com/qwazar14/custom-mobile-filter), [secure-patch](https://github.com/qwazar14/secure-patch), [pinned-menu](https://github.com/qwazar14/pinned-menu)) and two things I make for fun: [riverfishing](https://github.com/qwazar14/riverfishing), a fishing simulator mod for Minecraft, and [pixel-forge](https://github.com/qwazar14/pixel-forge), a pixel-art editor on Godot.
